@@ -1,18 +1,59 @@
-#  About Me:
-I'm currently working as a software engineer in Uritect
+# About Me
 
+I'm currently working as a full-stack developer at Uritect.
 
-##  Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abtinzandi) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@@abtinzandi) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/19677590) 
+## Things I've done to make the world a better place
 
-#  Tech Stack:
-![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![ANDROID](https://img.shields.io/badge/android-%2320232a.svg?style=for-the-badge&logo=android&logoColor=%a4c639) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)  ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![ElasticSearch](https://img.shields.io/badge/-ElasticSearch-005571?style=for-the-badge&logo=elasticsearch) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![KIBANA](https://img.shields.io/badge/kibana-005571.svg?style=for-the-badge&logo=kibana&logoColor=white&color=%23005571)
+<table>
+  <tr>
+    <td width="96" align="center"><img src="assets/rod.webp" width="72" height="72" alt="ROD Dataset logo"></td>
+    <td>
+      <b>ROD Dataset</b><br>
+      An open pedestrian-view dataset that helps computer vision models spot everyday obstacles: 24,326 images, 40,195 boxes and 25 classes.<br><br>
+      <a href="https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO"><img alt="Hugging Face downloads" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwalksentry.com%2Fapi%2Fdataset-stats&amp;query=%24.huggingface.downloads&amp;label=Hugging+Face&amp;suffix=+downloads&amp;logo=huggingface&amp;logoColor=white&amp;labelColor=B7791F&amp;color=B7791F&amp;cacheSeconds=3600"></a>
+      <a href="https://www.kaggle.com/datasets/abtinzandi/obstacle-detection-dataset"><img alt="Kaggle downloads" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwalksentry.com%2Fapi%2Fdataset-stats&amp;query=%24.kaggle.downloads&amp;label=Kaggle&amp;suffix=+downloads&amp;logo=kaggle&amp;logoColor=white&amp;labelColor=168DB8&amp;color=168DB8&amp;cacheSeconds=3600"></a>
+      <a href="https://github.com/Real-time-Obstacle-Detector/ROD-Dataset-Train"><img alt="Training code" src="https://img.shields.io/badge/Training%20code-24292F?logo=github&amp;logoColor=white"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="96" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/annotationflow-mark-on-dark.svg"><img src="assets/annotationflow-mark.svg" width="72" height="72" alt="AnnotationFlow logo"></picture></td>
+    <td>
+      <b>AnnotationFlow</b><br>
+      An open-source pipeline that cleans images, annotates them automatically and exports YOLO-ready datasets.<br><br>
+      <a href="https://github.com/Real-time-Obstacle-Detector/AnnotationFlow"><img alt="AnnotationFlow on GitHub" src="https://img.shields.io/badge/GitHub-24292F?logo=github&amp;logoColor=white"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="96" align="center"><img src="assets/archibi.webp" width="72" height="72" alt="Archibi app icon"></td>
+    <td>
+      <b>Archibi</b><br>
+      An AI design app that turns photos and sketches into interior, exterior and garden designs.<br><br>
+      <a href="https://apps.apple.com/ca/app/archibi-ai-home-room-design/id6756135453"><img alt="Archibi on the App Store" src="https://img.shields.io/badge/App%20Store-0D96F6?logo=appstore&amp;logoColor=white"></a>
+      <a href="https://play.google.com/store/apps/details?id=uritect.com.main"><img alt="Archibi on Google Play" src="https://img.shields.io/badge/Google%20Play-34A853?logo=googleplay&amp;logoColor=white"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="96" align="center"><img src="assets/blink20.webp" width="72" height="72" alt="Blink20 app icon"></td>
+    <td>
+      <b>Blink20</b><br>
+      A lightweight eye-break timer for the 20-20-20 rule, with everything kept on your device.<br><br>
+      <a href="https://apps.apple.com/ca/app/blink20/id6790842122"><img alt="Blink20 on the App Store" src="https://img.shields.io/badge/App%20Store-0D96F6?logo=appstore&amp;logoColor=white"></a>
+      <a href="https://play.google.com/store/apps/details?id=blink20.main.app"><img alt="Blink20 on Google Play" src="https://img.shields.io/badge/Google%20Play-34A853?logo=googleplay&amp;logoColor=white"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="96" align="center"><img src="assets/brightment.webp" width="72" height="72" alt="Brightment app icon"></td>
+    <td>
+      <b>Brightment</b><br>
+      Shows homeowners how a brighter basement could look, with AI concepts made from their own photos.<br><br>
+      <a href="https://apps.apple.com/ca/app/brightment-bright-basement/id6801946573"><img alt="Brightment on the App Store" src="https://img.shields.io/badge/App%20Store-0D96F6?logo=appstore&amp;logoColor=white"></a>
+      <a href="https://play.google.com/store/apps/details?id=brightment.main.app"><img alt="Brightment on Google Play" src="https://img.shields.io/badge/Google%20Play-34A853?logo=googleplay&amp;logoColor=white"></a>
+    </td>
+  </tr>
+</table>
 
-#  GitHub Stats:
-![](https://github-readme-streak-stats.herokuapp.com/?user=Abtinz&theme=great-gatsby&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Abtinz&theme=great-gatsby&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
-
-
-[![](https://visitcount.itsvg.in/api?id=Abtinz&icon=6&color=12)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+  <a href="https://abtinz.com"><img alt="Website" src="https://img.shields.io/badge/Website-345B86?logo=googlechrome&amp;logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/abtinzandi"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NDggNTEyIiBmaWxsPSJ3aGl0ZSI%2BPHBhdGggZD0iTTQxNiAzMkgzMS45QzE0LjMgMzIgMCA0Ni41IDAgNjQuM3YzODMuNEMwIDQ2NS41IDE0LjMgNDgwIDMxLjkgNDgwSDQxNmMxNy42IDAgMzItMTQuNSAzMi0zMi4zVjY0LjNjMC0xNy44LTE0LjQtMzIuMy0zMi0zMi4zek0xMzUuNCA0MTZINjlWMjAyLjJoNjYuNVY0MTZ6bS0zMy4yLTI0M2MtMjEuMyAwLTM4LjUtMTcuMy0zOC41LTM4LjVTODAuOSA5NiAxMDIuMiA5NmMyMS4yIDAgMzguNSAxNy4zIDM4LjUgMzguNSAwIDIxLjMtMTcuMiAzOC41LTM4LjUgMzguNXptMjgyLjEgMjQzaC02Ni40VjMxMmMwLTI0LjgtLjUtNTYuNy0zNC41LTU2LjctMzQuNiAwLTM5LjkgMjctMzkuOSA1NC45VjQxNmgtNjYuNFYyMDIuMmg2My43djI5LjJoLjljOC45LTE2LjggMzAuNi0zNC41IDYyLjktMzQuNSA2Ny4yIDAgNzkuNyA0NC4zIDc5LjcgMTAxLjlWNDE2eiIvPjwvc3ZnPg%3D%3D&amp;logoColor=white"></a>
+  <a href="https://medium.com/@abtinzandi"><img alt="Medium" src="https://img.shields.io/badge/Medium-12100E?logo=medium&amp;logoColor=white"></a>
+</p>
