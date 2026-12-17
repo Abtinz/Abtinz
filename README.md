@@ -18,9 +18,10 @@ I'm currently working as a full-stack developer at Uritect.
   <tr>
     <td width="96" align="center"><img src="assets/annotationflow.png" width="72" height="72" alt="AnnotationFlow logo"></td>
     <td>
-      <a href="https://github.com/Real-time-Obstacle-Detector/AnnotationFlow"><b>AnnotationFlow</b></a><br>
+      <a href="https://annotationflow.app"><b>AnnotationFlow</b></a><br>
       An open-source pipeline that cleans images, annotates them automatically and exports YOLO-ready datasets.<br><br>
-      <a href="https://github.com/Real-time-Obstacle-Detector/AnnotationFlow"><img alt="AnnotationFlow on GitHub" src="https://img.shields.io/badge/AnnotationFlow-24292F?logo=github&amp;logoColor=white"></a>
+      <a href="https://annotationflow.app"><img alt="AnnotationFlow website" src="https://img.shields.io/badge/Website-345B86?logo=googlechrome&amp;logoColor=white"></a>
+      <a href="https://github.com/Real-time-Obstacle-Detector/AnnotationFlow"><img alt="AnnotationFlow on GitHub" src="https://img.shields.io/badge/GitHub-24292F?logo=github&amp;logoColor=white"></a>
     </td>
   </tr>
   <tr>
@@ -28,6 +29,7 @@ I'm currently working as a full-stack developer at Uritect.
     <td>
       <a href="https://abtinz.com/#project-archibi"><b>Archibi</b></a><br>
       An AI design app that turns photos and sketches into interior, exterior and garden designs.<br><br>
+      <a href="https://app.archibi.ca"><img alt="Archibi website" src="https://img.shields.io/badge/Website-345B86?logo=googlechrome&amp;logoColor=white"></a>
       <a href="https://apps.apple.com/ca/app/archibi-ai-home-room-design/id6756135453"><img alt="Archibi on the App Store" src="https://img.shields.io/badge/App%20Store-0D96F6?logo=appstore&amp;logoColor=white"></a>
       <a href="https://play.google.com/store/apps/details?id=uritect.com.main"><img alt="Archibi on Google Play" src="https://img.shields.io/badge/Google%20Play-34A853?logo=googleplay&amp;logoColor=white"></a>
     </td>
@@ -37,6 +39,7 @@ I'm currently working as a full-stack developer at Uritect.
     <td>
       <a href="https://abtinz.com/#project-blink20"><b>Blink20</b></a><br>
       A lightweight eye-break timer for the 20-20-20 rule, with everything kept on your device.<br><br>
+      <a href="https://blink20.com"><img alt="Blink20 website" src="https://img.shields.io/badge/Website-345B86?logo=googlechrome&amp;logoColor=white"></a>
       <a href="https://apps.apple.com/ca/app/blink20/id6790842122"><img alt="Blink20 on the App Store" src="https://img.shields.io/badge/App%20Store-0D96F6?logo=appstore&amp;logoColor=white"></a>
       <a href="https://play.google.com/store/apps/details?id=blink20.main.app"><img alt="Blink20 on Google Play" src="https://img.shields.io/badge/Google%20Play-34A853?logo=googleplay&amp;logoColor=white"></a>
     </td>
@@ -46,6 +49,7 @@ I'm currently working as a full-stack developer at Uritect.
     <td>
       <a href="https://abtinz.com/#project-brightment"><b>Brightment</b></a><br>
       Shows homeowners how a brighter basement could look, with AI concepts made from their own photos.<br><br>
+      <a href="https://brightment.ca"><img alt="Brightment website" src="https://img.shields.io/badge/Website-345B86?logo=googlechrome&amp;logoColor=white"></a>
       <a href="https://apps.apple.com/ca/app/brightment-bright-basement/id6801946573"><img alt="Brightment on the App Store" src="https://img.shields.io/badge/App%20Store-0D96F6?logo=appstore&amp;logoColor=white"></a>
       <a href="https://play.google.com/store/apps/details?id=brightment.main.app"><img alt="Brightment on Google Play" src="https://img.shields.io/badge/Google%20Play-34A853?logo=googleplay&amp;logoColor=white"></a>
     </td>
