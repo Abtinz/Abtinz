@@ -59,7 +59,7 @@ I'm currently working as a full-stack developer at Uritect.
     <td>
       <a href="https://augova.com"><b>Augova</b></a><br>
       AI voice agents I help build: they answer calls, capture enquiries and book appointments for small businesses.<br><br>
-      <a href="https://augova.com/voice-agents"><img alt="Augova voice agents" src="https://img.shields.io/badge/Voice%20agents-0F766E?logo=googlechrome&amp;logoColor=white"></a>
+      <a href="https://demo.augova.com"><img alt="Augova voice agent demo" src="https://img.shields.io/badge/Voice%20agent%20demo-0F766E?logo=googlechrome&amp;logoColor=white"></a>
       <a href="https://augova.com"><img alt="Augova website" src="https://img.shields.io/badge/Website-345B86?logo=googlechrome&amp;logoColor=white"></a>
       <a href="https://augova.com/blog"><img alt="Augova blog" src="https://img.shields.io/badge/Blog-24292F?logo=rss&amp;logoColor=white"></a>
     </td>
