@@ -64,14 +64,6 @@ I'm currently working as a full-stack developer at Uritect.
       <a href="https://augova.com/blog"><img alt="Augova blog" src="https://img.shields.io/badge/Blog-24292F?logo=rss&amp;logoColor=white"></a>
     </td>
   </tr>
-  <tr>
-    <td width="96" align="center"><img src="assets/idinext.png" width="72" height="72" alt="IDINEXT logo"></td>
-    <td>
-      <a href="https://idinext.com"><b>IDINEXT</b></a><br>
-      A bilingual platform where organizations collect ideas, review them step by step and turn the best ones into projects.<br><br>
-      <a href="https://idinext.com"><img alt="idinext.com" src="https://img.shields.io/badge/idinext.com-478BF3?logo=googlechrome&amp;logoColor=white"></a>
-    </td>
-  </tr>
 </table>
 
 <p align="center">
